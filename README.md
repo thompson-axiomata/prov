@@ -1,6 +1,8 @@
 ## PROV-O · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#prov-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/prov/) · [Publisher resource](https://www.w3.org/TR/prov-o/)
+[Explore PROV-O in WebVOWL](https://webvowl.thompsonaxiomata.com/#prov-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#prov-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/prov/) · [Publisher resource](https://www.w3.org/TR/prov-o/)
+
+2013-04-30 · W3C. Structural diagram of the Recommendation vocabulary. [Publisher source](https://www.w3.org/ns/prov-o.ttl)
 
 Describes how activities, entities and agents contribute to the history of a result.
 

@@ -1,8 +1,12 @@
-## PROV-O · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> PROV-O · Independent study guide
 
 [Explore PROV-O in WebVOWL](https://webvowl.thompsonaxiomata.com/#prov-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#prov-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/prov/) · [Publisher resource](https://www.w3.org/TR/prov-o/)
 
 2013-04-30 · W3C. Structural diagram of the Recommendation vocabulary. [Publisher source](https://www.w3.org/ns/prov-o.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="PROV-O architecture: starting point, expanded terms, qualified relations"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/prov/"><img src="https://raw.githubusercontent.com/thompson-axiomata/prov/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of PROV-O, vocabulary"></a></p>
 

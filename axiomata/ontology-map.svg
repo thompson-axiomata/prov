@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 958" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">PROV-O architecture</title>
+<desc id="d">Starting point: Entity, Activity, Agent; Expanded terms: Plan and bundle, Location, Role, Instantaneous event; Qualified relations: Entity influence, Activity influence, Agent influence</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">PROV-O</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Where data came from and who is responsible</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">30 classes · 50 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Starting point</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">The three core classes</text>
+<rect x="24" y="459.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="459.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="493.0" font-size="18" fill="#23617a" font-weight="700">Expanded terms</text>
+<text x="46.0" y="516.0" font-size="13" fill="#4c5d69" font-weight="400">More detail about each</text>
+<rect x="24" y="692.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="692.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="726.0" font-size="18" fill="#008881" font-weight="700">Qualified relations</text>
+<text x="46.0" y="749.0" font-size="13" fill="#4c5d69" font-weight="400">Relations that carry their</text>
+<text x="46.0" y="767.0" font-size="13" fill="#4c5d69" font-weight="400">own details</text>
+<path d="M1183.0 479.0L1183.0 374.0Q1183.0 365.0 1174.0 365.0L1016.0 365.0Q1007.0 365.0 1007.0 356.0L1007.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M616.0 712.0L616.0 660.5Q616.0 651.5 625.0 651.5L800.0 651.5Q809.0 651.5 809.0 642.5L809.0 591.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1037.0 308.0L1037.0 384.5Q1037.0 393.5 1046.0 393.5L1331.0 393.5Q1340.0 393.5 1340.0 384.5L1340.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1037.0 308.0L1037.0 384.5Q1037.0 393.5 1046.0 393.5L1331.0 393.5Q1340.0 393.5 1340.0 384.5L1340.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1376.0 308.0L1376.0 413.0Q1376.0 422.0 1367.0 422.0L1076.0 422.0Q1067.0 422.0 1067.0 413.0L1067.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1376.0 308.0L1376.0 413.0Q1376.0 422.0 1367.0 422.0L1076.0 422.0Q1067.0 422.0 1067.0 413.0L1067.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1304.0 308.0L1304.0 441.5Q1304.0 450.5 1295.0 450.5L653.0 450.5Q644.0 450.5 644.0 441.5L644.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1304.0 308.0L1304.0 441.5Q1304.0 450.5 1295.0 450.5L653.0 450.5Q644.0 450.5 644.0 441.5L644.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M917.0 308.0L917.0 356.0Q917.0 365.0 908.0 365.0L617.0 365.0Q608.0 365.0 608.0 356.0L608.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M917.0 308.0L917.0 356.0Q917.0 365.0 908.0 365.0L617.0 365.0Q608.0 365.0 608.0 356.0L608.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1348.0 712.0L1348.0 660.5Q1348.0 651.5 1339.0 651.5L1184.0 651.5Q1175.0 651.5 1175.0 642.5L1175.0 591.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1348.0 712.0L1348.0 660.5Q1348.0 651.5 1339.0 651.5L1184.0 651.5Q1175.0 651.5 1175.0 642.5L1175.0 591.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M977.0 308.0L977.0 329.0Q977.0 336.5 984.5 336.5L984.5 336.5Q992.0 336.5 992.0 344.0L992.0 617.2Q992.0 621.2 996.0 621.2L996.0 621.2Q1000.0 621.2 1000.0 625.2L1000.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M977.0 308.0L977.0 329.0Q977.0 336.5 984.5 336.5L984.5 336.5Q992.0 336.5 992.0 344.0L992.0 617.2Q992.0 621.2 996.0 621.2L996.0 621.2Q1000.0 621.2 1000.0 625.2L1000.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M947.0 308.0L947.0 384.5Q947.0 393.5 938.0 393.5L635.0 393.5Q626.0 393.5 626.0 402.5L626.0 612.2Q626.0 621.2 635.0 621.2L643.0 621.2Q652.0 621.2 652.0 630.2L652.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M947.0 308.0L947.0 384.5Q947.0 393.5 938.0 393.5L635.0 393.5Q626.0 393.5 626.0 402.5L626.0 612.2Q626.0 621.2 635.0 621.2L643.0 621.2Q652.0 621.2 652.0 630.2L652.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1412.0 308.0L1412.0 327.5Q1412.0 336.5 1403.0 336.5L1367.0 336.5Q1358.0 336.5 1358.0 345.5L1358.0 612.2Q1358.0 621.2 1367.0 621.2L1375.0 621.2Q1384.0 621.2 1384.0 630.2L1384.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1412.0 308.0L1412.0 327.5Q1412.0 336.5 1403.0 336.5L1367.0 336.5Q1358.0 336.5 1358.0 345.5L1358.0 612.2Q1358.0 621.2 1367.0 621.2L1375.0 621.2Q1384.0 621.2 1384.0 630.2L1384.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M773.0 591.0L773.0 672.8Q773.0 681.8 764.0 681.8L452.0 681.8Q443.0 681.8 443.0 672.8L443.0 591.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M773.0 591.0L773.0 672.8Q773.0 681.8 764.0 681.8L452.0 681.8Q443.0 681.8 443.0 672.8L443.0 591.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M845.0 591.0L845.0 672.8Q845.0 681.8 854.0 681.8L1532.0 681.8Q1541.0 681.8 1541.0 672.8L1541.0 591.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M845.0 591.0L845.0 672.8Q845.0 681.8 854.0 681.8L1532.0 681.8Q1541.0 681.8 1541.0 672.8L1541.0 591.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1132.2" y="382.5" width="112.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1188.5" y="398.0" font-size="13" fill="#8a4315" text-anchor="middle">wasGeneratedBy</text>
+<rect x="1199.7" y="411.0" width="43.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1221.5" y="426.5" font-size="13" fill="#8a4315" text-anchor="middle">used</text>
+<rect x="907.4" y="439.5" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="974.0" y="455.0" font-size="13" fill="#8a4315" text-anchor="middle">wasAssociatedWith</text>
+<rect x="702.8" y="354.0" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="762.5" y="369.5" font-size="13" fill="#8a4315" text-anchor="middle">wasAttributedTo</text>
+<rect x="1229.3" y="640.5" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1261.5" y="656.0" font-size="13" fill="#8a4315" text-anchor="middle">hadPlan</text>
+<rect x="911.0" y="325.5" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="984.5" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">qualifiedDerivation</text>
+<rect x="713.0" y="382.5" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="786.5" y="398.0" font-size="13" fill="#8a4315" text-anchor="middle">qualifiedGeneration</text>
+<rect x="1308.0" y="325.5" width="154.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1385.0" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">qualifiedAssociation</text>
+<rect x="575.9" y="670.8" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="608.0" y="686.2" font-size="13" fill="#8a4315" text-anchor="middle">hadRole</text>
+<rect x="1150.5" y="670.8" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1193.0" y="686.2" font-size="13" fill="#8a4315" text-anchor="middle">atLocation</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Entity</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >Collection</text>
+<rect x="1240.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1240.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1252.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Activity</text>
+<text x="1464.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1252.0" y="250.0" font-size="13.5" fill="#19242d" >endedat time</text>
+<text x="1252.0" y="271.0" font-size="13.5" fill="#19242d" >generated</text>
+<text x="1252.0" y="292.0" font-size="13.5" fill="#19242d" >invalidated</text>
+<rect x="508.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M508.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="520.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Agent</text>
+<text x="732.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="520.0" y="250.0" font-size="13.5" fill="#19242d" >Person</text>
+<text x="520.0" y="271.0" font-size="13.5" fill="#19242d" >Organization</text>
+<text x="520.0" y="292.0" font-size="13.5" fill="#19242d" >Software Agent</text>
+<rect x="1057.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Plan and bundle</text>
+<text x="1281.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1069.0" y="533.0" font-size="13.5" fill="#19242d" >Plan</text>
+<text x="1069.0" y="554.0" font-size="13.5" fill="#19242d" >Bundle</text>
+<rect x="1423.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Location</text>
+<text x="1647.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<rect x="325.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Role</text>
+<text x="549.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<rect x="691.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Instantaneous event</text>
+<text x="915.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="703.0" y="533.0" font-size="13.5" fill="#19242d" >End</text>
+<text x="703.0" y="554.0" font-size="13.5" fill="#19242d" >Start</text>
+<text x="703.0" y="575.0" font-size="13.5" fill="#19242d" >Usage</text>
+<rect x="874.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Entity influence</text>
+<text x="1098.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="886.0" y="766.0" font-size="13.5" fill="#19242d" >Derivation</text>
+<rect x="508.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M508.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="520.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Activity influence</text>
+<text x="732.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="520.0" y="766.0" font-size="13.5" fill="#19242d" >Generation</text>
+<text x="520.0" y="787.0" font-size="13.5" fill="#19242d" >Invalidation</text>
+<text x="520.0" y="808.0" font-size="13.5" fill="#19242d" >Communication</text>
+<rect x="1240.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1240.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1252.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Agent influence</text>
+<text x="1464.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="1252.0" y="766.0" font-size="13.5" fill="#19242d" >Association</text>
+<text x="1252.0" y="787.0" font-size="13.5" fill="#19242d" >Delegation</text>
+<text x="1252.0" y="808.0" font-size="13.5" fill="#19242d" >Attribution</text>
+<text x="46.0" y="882.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 878.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="882.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 878.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="882.0" font-size="13" fill="#4c5d69" >core relationships</text>
+<text x="482.0" y="882.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 902.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="930.0" font-size="13" fill="#4c5d69" >Source: W3C PROV-O, 30 April 2013</text>
+<text x="1712.0" y="930.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>

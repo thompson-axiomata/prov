@@ -4,6 +4,16 @@
 
 2013-04-30 · W3C. Structural diagram of the Recommendation vocabulary. [Publisher source](https://www.w3.org/ns/prov-o.ttl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/prov/"><img src="https://raw.githubusercontent.com/thompson-axiomata/prov/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of PROV-O, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/prov/) · 30 classes, 65 properties |
+| **Persistent IRI** | <http://www.w3.org/ns/prov-o#> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/prov> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/prov/> |
+| **License** | [W3C Document License (specification)](https://www.w3.org/copyright/document-license/) |
+
 Describes how activities, entities and agents contribute to the history of a result.
 
 ```mermaid
@@ -15,3 +25,5 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [w3c/prov](https://github.com/w3c/prov) at [`aa82bd71b6`](https://github.com/w3c/prov/commit/aa82bd71b6bb1f7b735bf3f7f5b948fae87764f0). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/prov/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=prov">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=prov">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=prov">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=prov">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=prov">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=prov">Book a call</a></p>

@@ -14,4 +14,4 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [w3c/prov](https://github.com/w3c/prov) at [`aa82bd71b6`](https://github.com/w3c/prov/commit/aa82bd71b6bb1f7b735bf3f7f5b948fae87764f0). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [w3c/prov](https://github.com/w3c/prov) at [`aa82bd71b6`](https://github.com/w3c/prov/commit/aa82bd71b6bb1f7b735bf3f7f5b948fae87764f0). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
